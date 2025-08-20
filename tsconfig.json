@@ -1,0 +1,26 @@
+{
+  "compilerOptions": {
+    /* --- Konfigurasi Inti yang Kita Butuhkan --- */
+
+    // Target output JavaScript kita
+    "target": "es6",
+
+    // Perpustakaan fitur yang kita izinkan (FIX untuk .padStart() dan DOM)
+    "lib": ["dom", "es2017"],
+
+    // Sistem modul yang dimengerti browser (FIX untuk error 'exports')
+    "module": "es6",
+    
+    // Lokasi output dan input file kita
+    "outDir": "./dist",
+    "rootDir": "./src",
+
+    /* --- Pengaturan Kualitas Kode Standar --- */
+
+    // Mengaktifkan semua pengecekan ketat dari TypeScript
+    "strict": true,
+
+    // Memastikan kompatibilitas antar jenis modul
+    "esModuleInterop": true
+  }
+}
